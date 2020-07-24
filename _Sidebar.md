@@ -1,5 +1,3 @@
-## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-** [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-** [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-** [API Reference](http://onevcat.github.io/Kingfisher/)
+## CSharp
+* [枚举](https://github.com/axzxs2001/Asp.NetCoreExperiment/tree/master/Asp.NetCoreExperiment/CSharp/EnumDemo)
+* [循环日期和时间](https://github.com/axzxs2001/Asp.NetCoreExperiment/tree/master/Asp.NetCoreExperiment/CSharp/LoopDateAndTime)
